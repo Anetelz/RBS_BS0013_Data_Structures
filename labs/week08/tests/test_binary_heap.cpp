@@ -62,11 +62,53 @@ void test_duplicates() {
     assert(heap.check_invariant());
 }
 
+void test_correct_order(){
+    BinaryHeap<int> heap(std::vector<int>{60, 50, 30, 40, 20, 10});
+    assert(heap.check_invariant());
+    assert(heap.top() == 60);
+    heap.pop();
+    assert(heap.top() == 50);
+    heap.pop();
+    assert(heap.top() == 40);
+    heap.pop();
+    assert(heap.top() == 30);
+    heap.pop();
+    assert(heap.top() == 20);
+    heap.pop();
+    assert(heap.top() == 10);
+    heap.pop();
+    assert(heap.empty());
+}
+
+void test_negative(){
+    BinaryHeap<int> heap(std::vector<int>{-60, -50, -30, -40, -20, -10});
+    assert(heap.check_invariant());
+    assert(heap.top() == -10);
+    heap.pop();
+    assert(heap.top() == -20);
+    heap.pop();
+    assert(heap.top() == -30);
+    heap.pop();
+    assert(heap.top() == -40);
+    heap.pop();
+    assert(heap.top() == -50);
+    heap.pop();
+    assert(heap.top() == -60);
+    heap.pop();
+    assert(heap.empty());
+}
+
+
+
 int main() {
     test_empty_and_single_value();
     test_sift_up();
     test_sift_down_and_priority_order();
     test_duplicates();
+    test_correct_order();
+    test_negative();
 
     std::cout << "Week 8 public tests passed.\n";
 }
+
+
