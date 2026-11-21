@@ -30,9 +30,31 @@ void test_degenerate_height() {
     for (int x = 1; x <= 7; ++x) assert(t.insert(x));
     assert(t.height() == 7 && t.check_invariant());
 }
+
+//Add at least two new tests: a root-deletion case and one duplicate/extreme-key case.
+void test_root_deletion(){
+    IntBST t;
+    for (int x : {50,30,70,20,40,60,80}) assert(t.insert(x));
+    assert(t.erase(50));
+    assert(!t.contains(50));
+    assert(t.size() == 6);
+    assert(t.check_invariant());
+}
+
+void test_duplicate(){
+    IntBST t;
+    for (int x : {50,30,70,20,40,60,80}) assert(t.insert(x));
+    assert(!t.insert(50));
+    assert(t.contains(50));
+    assert(t.check_invariant());
+}
+
 int main() {
     test_empty_singleton();
     test_search_and_deletion();
     test_degenerate_height();
+    test_root_deletion();
+    test_duplicate();
     std::cout << "Week 9 public tests passed.\n";
 }
+

@@ -20,4 +20,3 @@ The bottom-up heap construction sift-down process starts at the last internal no
 
 5. **Library comparison.** Give one reason to use `std::priority_queue` in production code and one reason implementing `BinaryHeap<T>` is pedagogically useful.
 `std::priority_queue` is a reliable, well-tested option for using a heap structure without needing to create it yourself. Implementing `BinaryHeap<T>` is pedagogically useful as it helps to understand the internral work of heap operations.
-
