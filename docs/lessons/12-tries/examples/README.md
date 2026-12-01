@@ -10,3 +10,10 @@ These programs are isolated concept demonstrations, not the assessed trie lab so
 - [safe-pruning.cpp](safe-pruning.cpp) — Test the pruning predicate in isolation. Expected output: `Only nonroot unused leaves may be pruned`.
 - [child-representations.cpp](child-representations.cpp) — Compare slot and entry counts, not total object sizes. Expected output: `26 slots vs 2 entries (not total bytes)`.
 - [lexicographic-order.cpp](lexicographic-order.cpp) — Observe ordered map iteration. Expected output: `art`.
+
+## Version 2 — deeper implementation demonstrations
+
+- [node-layout.cpp](node-layout.cpp) — Measure inline object layout; values depend on ABI, deleter and library. Expected output: Implementation-dependent byte counts.
+- [child-count-invariant.cpp](child-count-invariant.cpp) — Maintain and verify cached occupancy for a tiny generic node, not trie erase. Expected output: Cached count agrees with actual occupancy
+- [explicit-stack.cpp](explicit-stack.cpp) — Observe explicit-stack DFS on a small integer tree; no dictionary completion solution. Expected output: Preorder: 0 1 3 2
+- [sorted-prefix-range.cpp](sorted-prefix-range.cpp) — Compare the sorted-vector alternative; count string comparison and output costs. Expected output: car, cart, cat on separate lines

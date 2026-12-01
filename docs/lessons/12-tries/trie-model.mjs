@@ -9,7 +9,7 @@ function createTrie(words=[]){const t={root:node(),size:0};for(const w of words)
 
 function operate(t,op,k,record=true){
 if(!["insert","contains","prefix","complete","erase"].includes(op))throw new Error("Unknown operation");valid(k,op!=="insert");
-let n=t.root,p="",path=[],frames=[],stats={lookups:0,allocations:0,terminalChanges:0,pruned:0,slots:0,visited:0,emitted:0};
+let n=t.root,p="",path=[],frames=[],stats={validation:k.length,lookups:0,allocations:0,terminalChanges:0,pruned:0,slots:0,visited:0,emitted:0};
 const emit=(message,active=p,processed=p.length,phase="walk")=>{if(record)frames.push({message,active,processed,phase,stats:{...stats},...snapshot(t)})};
 const finish=(result,message)=>{emit(message,p,k.length,"done");return {result,frames,stats}};
 emit("Start at the permanent root.");

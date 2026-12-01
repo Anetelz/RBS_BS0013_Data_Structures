@@ -234,4 +234,17 @@ export const questions=[
     0,
     "Hashing and equality depend on string length."
   ]
+,
+["Five keys car, cart, cat, dog, dot: nodes including root?",["9","10","11"],1,"Nine distinct nonempty prefixes plus the root."],
+["Insert car after cart. Allocations?",["0","1","3"],0,"car already exists as a path; only its terminal flag changes."],
+["Keys a, at, ate; delete at then ate. Nodes pruned in total?",["0","1","2"],2,"Deleting at clears a marker; deleting ate prunes e and t, retaining a."],
+["Which insertion order gives fewer logical nodes for a fixed distinct key set?",["Ascending","Descending","Neither"],2,"The final canonical trie is determined by the prefix set."],
+["M=10, A=26: non-null child slots?",["9","10","260"],0,"A rooted tree has M−1 edges."],
+["M=10, A=26, p=8: unused pointer payload bytes?",["2008","2080","72"],0,"(260−9)×8 = 2008 bytes."],
+["Valid 12-character key misses at the first edge after full validation. Traversal vs validation?",["1 and 12","12 and 1","1 and 1"],0,"Traversal stops early; validation scanned all characters."],
+["Insertion allocates K dense nodes. Cost?",["Θ(L+KA)","Θ(MA) always","Θ(K) always"],0,"Validation and traversal cost Θ(L); initialization adds Θ(KA)."],
+["Why does completing an empty prefix sometimes cost more than a long one?",["It can visit the whole trie","It must allocate a root","It is an invalid input"],0,"Output and visited nodes matter independently of prefix length."],
+["Query car against single compressed edge cart: exact membership?",["Yes","No, but it is a prefix","No prefix either"],1,"The query ends inside an edge and is not terminal."],
+["Routes ε, 10, 101; destination 10101. Selected route?",["ε","10","101"],2,"Choose the deepest stored prefix encountered."],
+["Precomposed ā and a + combining macron: what can make canonical equivalents identical?",["NFC normalization","ASCII indexing","Sorting code units"],0,"Normalize keys and queries consistently; byte sequences differ before normalization."]
 ];

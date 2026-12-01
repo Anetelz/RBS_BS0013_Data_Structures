@@ -30,7 +30,7 @@ Week 10 Version 1 includes BST/AVL comparison, rotation and insertion playback, 
 
 Week 9 Version 1 includes 15 constructor presets, search and insertion traces, four traversals, eight deletion scenarios, symbolic ownership snapshots, nine invariant challenges, complexity experiments, 30 formative questions and eight standalone C++20 demonstrations.
 
-Week 12 Version 1 includes 12 dictionary presets, independent operation playback, live completion, deletion prediction, eight invariant repairs, dense/sparse storage experiments, radix compression, 24 formative questions and eight independent C++20 demonstrations.
+Week 12 Version 2 builds on V1 with 20 presets, 11 guided operation traces, 12 invariant repairs, 21 collapsible deep dives, 12 contextual notes, eight independent investigations, interactive Unicode and binary routing, 36 questions and 12 standalone C++20 examples.
 
 Week 2 Version 1 includes symbolic object and pointer models, scope and allocation playback, 10 memory-error challenges, four guided sanitizer reports, node-chain editing, 30 formative questions and ten independent C++20 demos (plus two intentionally unsafe diagnostic examples).
 
