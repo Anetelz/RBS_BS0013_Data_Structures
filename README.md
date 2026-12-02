@@ -14,7 +14,12 @@ Public student materials for **BS0013 Data Structures** at Riga Business School,
 - `labs/week05/` — Week 5 circular-queue practical;
 - `labs/week06/` — Week 6 linear-probing hash-map practical;
 - `labs/week08/` — Week 8 binary-heap / priority-queue practical;
-- `labs/week09/` — Week 9 binary-search-tree practical.
+- `labs/week09/` — Week 9 binary-search-tree practical;
+- `labs/week10/` — Week 10 AVL-tree practical.
+- `labs/week11/` — Week 11 graph representation practical.
+- `labs/week12/` — Week 12 trie practical.
+- `labs/week13/` — Week 13 B-tree practical.
+- `labs/week14/` — Week 14 capstone and benchmark.
 
 ## Use GitHub Codespaces
 
@@ -57,27 +62,14 @@ git push origin main
 
 A normal weekly update should merge cleanly because new material is usually added in new week folders. If Git reports a merge conflict, inspect `git status` and resolve the conflict before continuing; do not discard your previous lab work merely to obtain the update.
 
-## Current practical: Week 9
+## Current practical: Week 14
 
-After synchronizing your fork:
+Update your fork using the [Week 14 Codespaces instructions](labs/week14/instructions.md). Then follow the [assignment](labs/week14/assignment.md), implement four membership indexes, run tests, benchmark in Release mode and complete the reflection.
 
-~~~bash
-cd labs/week09
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
-cmake --build build
-ctest --test-dir build --output-on-failure
-~~~
+[Week 14 lecture — STL, Iterators and Selection](lectures/week14/lecture.md)
 
-Read labs/week09/instructions.md and labs/week09/assignment.md. The starter builds but deliberately fails tests until the BST TODOs are implemented.
+[Week 13 — B-trees and B+ trees](lectures/week13/lecture.md)
 
-After completing the implementation, verify with:
+## Interactive course website
 
-~~~bash
-bash scripts/check-week09.sh
-~~~
-
-This runs public tests in normal and sanitizer configurations. Keep build/ and build-sanitize/ out of commits.
-
-## Week 9 lecture reading
-
-[Binary Search Trees](lectures/week09/lecture.md) provides the lecture's diagrams, invariant explanations, operation traces and complexity discussion.
+The [BS0013 interactive website](docs/index.html) contains overview pages for all 14 weeks and the interactive Week 11 graph lesson (Version 4), with 27 categorized presets, explicit graph imports, synchronized operation comparisons, guided invariant repairs, 22 optional C++ notes and eleven standalone C++20 demonstrations. The site is published at https://valrcs.github.io/RBS_BS0013_Data_Structures/. See [website setup](docs/README.md) for local preview instructions.
